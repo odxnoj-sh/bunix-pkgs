@@ -1,0 +1,8 @@
+name towers
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: place towers so the views match
+file executable.elf 114392 2add97d92ac97d6020d717aea6318b49607e02d64f2e7d28e09ecdadb38162ae
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

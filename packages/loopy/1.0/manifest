@@ -1,0 +1,8 @@
+name loopy
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: draw one loop around the numbers
+file executable.elf 278232 166262d38ac08a4dae954b69a4953b5943b70763f42a0b0ed20bf0278eee25a8
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

@@ -1,0 +1,8 @@
+name galaxies
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: split the grid into symmetric shapes
+file executable.elf 126672 138e1920f260f43b94d2a56f1e8e5d7e20ff2d496983e61fde0dfc479276eb34
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

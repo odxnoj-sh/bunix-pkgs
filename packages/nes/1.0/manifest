@@ -1,0 +1,10 @@
+name nes
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about NES emulator, with the game falling
+file executable.elf 73424 699af19d8a6e122f0f037c2f7b004739924e514ecca523bd92a32c27cbf4ecce
+file falling.nes 40976 e22b947542c2d7e595bf84725b333be7af8189c5965b9c53e356a249c7d79943
+file LICENSE 1072 6f27bbb94b336f7940bfe1373adc71c0629960553a2abac082bc8caf95a950df
+file LICENSE.falling 1069 030010f3b77794b439b35cb072e7097ebeee713cac44b2ec1c532cbed8b94acd

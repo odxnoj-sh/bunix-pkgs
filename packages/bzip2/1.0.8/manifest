@@ -1,0 +1,8 @@
+name bzip2
+version 1.0.8
+arch x86_64
+abi 1
+exec executable.elf
+about packs and unpacks .bz2 files
+file executable.elf 125728 9dda87095368a45d75cfe37a316a1a10b075ca49c7dd22fad1c55ec69520fd2d
+file LICENSE 1896 c6dbbf828498be844a89eaa3b84adbab3199e342eb5cb2ed2f0d4ba7ec0f38a3

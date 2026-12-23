@@ -1,0 +1,8 @@
+name guess
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: find the hidden colour code
+file executable.elf 106192 04cd6aa3e64f1a562bd4493c2ec2d5699ec1013b8f8cf9f1c13660aaf5f88f6b
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

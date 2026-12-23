@@ -1,0 +1,8 @@
+name dominosa
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: find the dominoes in the grid
+file executable.elf 122576 ad33934a23f4a1ee0831f91af67f6f8d4d90fef1e23016d3ec31af8edfa6b99d
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

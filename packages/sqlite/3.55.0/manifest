@@ -1,0 +1,7 @@
+name sqlite
+version 3.55.0
+arch x86_64
+abi 1
+exec executable.elf
+about the SQLite database
+file executable.elf 961624 136bea5721d2f967b5479c1973d30fd3017d8506bf614d1f740bf8f69bf7ef88

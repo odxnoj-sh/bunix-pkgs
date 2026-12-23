@@ -1,0 +1,8 @@
+name mines
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: find the mines without stepping on one
+file executable.elf 290512 882d52372de9e244d0cdf325cfd9daa9539d0aa6811dd5861c1b282fc8b1865e
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

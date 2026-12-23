@@ -1,0 +1,8 @@
+name flip
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: turn all the lights on
+file executable.elf 106192 fbd97f3a326d279975aa38dda47cac25d9d93c37022f12cd896ae9a02afea024
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

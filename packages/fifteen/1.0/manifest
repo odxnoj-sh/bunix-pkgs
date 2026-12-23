@@ -1,0 +1,8 @@
+name fifteen
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: slide the tiles into order
+file executable.elf 98008 87b48e7f65815e94b09feba918fe723ebdc8b92b7533f8fded40f52ab716464c
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

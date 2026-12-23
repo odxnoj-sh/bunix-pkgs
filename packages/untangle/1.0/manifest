@@ -1,0 +1,8 @@
+name untangle
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: move the points until no lines cross
+file executable.elf 110288 ee4f9b8aaebdd6de715bf46cdf549a8f1536db4449f6ab489af2ef795d26896e
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

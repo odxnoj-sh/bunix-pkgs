@@ -1,0 +1,8 @@
+name map
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: colour a map with four colours
+file executable.elf 122584 d41b5b41942c6eb5e2ce220156860a4f621ce0721bd3767897fc740efb15d6d8
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

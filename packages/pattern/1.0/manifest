@@ -1,0 +1,8 @@
+name pattern
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: paint the hidden picture
+file executable.elf 110288 316c08cb4bd0fc55c57cc72986e24f7139c14b2fb21fdbae768e91ca9773c0fd
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

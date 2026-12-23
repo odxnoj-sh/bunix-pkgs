@@ -1,0 +1,8 @@
+name slant
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: draw slanting lines without a loop
+file executable.elf 114392 7be2d35b9b86666202b32277dc0f25cd0f38715880832e89c502340def006d05
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

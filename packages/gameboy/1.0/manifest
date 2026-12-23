@@ -1,0 +1,10 @@
+name gameboy
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about Game Boy emulator, with Tobu Tobu Girl
+file executable.elf 77520 630b2ebc77bf837fbaa2cee3f4d1ed887a7bf669a8f63337083ac66b71f811b2
+file tobu.gb 262144 5d3871cae77db2287807e8914fd21f76203e73aa3fec20955489d45cb4571d8f
+file LICENSE 1467 c03bc40d75cdc3b9fa430caacbc7992a24789e5ed165b65293fade23f3730797
+file LICENSE.tobu 1315 6523f57877e4739ae69194f10d7143e98169895fca86e2df8a2c462e8f4fdb9d

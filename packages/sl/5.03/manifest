@@ -1,0 +1,8 @@
+name sl
+version 5.03
+arch x86_64
+abi 1
+exec executable.elf
+about a steam locomotive for when you mistype ls
+file executable.elf 57032 afb55d6266aa12a41c71bb5a55e76e360e2bf59124784472a798e7057b73f59b
+file LICENSE 334 72c7d262e2c9ddf019edc90af852a01a410338efff4e75e1c005b77ada4be7c4

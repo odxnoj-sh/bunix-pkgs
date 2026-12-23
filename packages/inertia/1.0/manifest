@@ -1,0 +1,8 @@
+name inertia
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: slide to the gems, miss the mines
+file executable.elf 110288 21feb309567a3cc9a2d4467a9d935886eec18b4b9052310fd0ceae489ca0936b
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

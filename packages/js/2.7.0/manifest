@@ -1,0 +1,8 @@
+name js
+version 2.7.0
+arch x86_64
+abi 1
+exec executable.elf
+about JavaScript, by Duktape
+file executable.elf 388808 e2f8517c6cad15e21b897417d4efa2dc26c6cd5d7708510d39bf78a20748374d
+file LICENSE 1175 c6b6659630ca6cb837afe982ecc79511bfca878b56296d628b02eb6f18789c29

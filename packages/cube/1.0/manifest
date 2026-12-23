@@ -1,0 +1,8 @@
+name cube
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: roll the cube over the blue squares
+file executable.elf 106192 c516544a3cd7ce1ef2a3ab7f4135c12d2ece331d38317825b6fe14a4eb5ae64b
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

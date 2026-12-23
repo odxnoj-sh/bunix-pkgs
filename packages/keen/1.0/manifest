@@ -1,0 +1,8 @@
+name keen
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: a number square with sums
+file executable.elf 126672 e0ded03d3d864b519e4e0ed802c3bc6189e16f0d14ea8e90d4f929215a85792d
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

@@ -1,0 +1,8 @@
+name lightup
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: place bulbs to light every square
+file executable.elf 110296 57c7c91bf8ccfece3c2916e56d2cf29160eb9a601403e1bb9c9e2648b8c7849a
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

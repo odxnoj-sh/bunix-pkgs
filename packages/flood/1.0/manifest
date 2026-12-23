@@ -1,0 +1,8 @@
+name flood
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: flood the grid with one colour
+file executable.elf 102096 25c853ff20e11a8d7d219cd8079284df0bf93b2113b8eff81619224370da6be0
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

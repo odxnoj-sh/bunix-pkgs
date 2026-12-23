@@ -1,0 +1,8 @@
+name tents
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: put a tent next to every tree
+file executable.elf 118480 b26500b147a4b273ab91400ad6672ee91287aa9bd82575ec4996e814d0c71e6a
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

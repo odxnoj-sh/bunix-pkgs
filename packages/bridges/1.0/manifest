@@ -1,0 +1,8 @@
+name bridges
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: join the islands with bridges
+file executable.elf 122576 b3584466e847bea0832c8c2a158ea11915ecaf15f942a68fa36afa9c03647af4
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

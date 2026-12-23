@@ -1,0 +1,8 @@
+name lua
+version 5.4.8
+arch x86_64
+abi 1
+exec executable.elf
+about the Lua programming language
+file executable.elf 249560 b1c6181f6efaf3bec33a1b481d9d821c9bb74f570fe9cc6ca5c9084ef7dc9885
+file LICENSE 1068 9459708605a3bf99509e64ecb77f2d8d50387adca92cea385a9015c317b6b269

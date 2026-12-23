@@ -1,1 +1,36 @@
-doom 1.0 DOOM in a window; needs a WAD in /mnt/apps/doom
+bridges 1.0 puzzle: join the islands with bridges
+bzip2 1.0.8 packs and unpacks .bz2 files
+cube 1.0 puzzle: roll the cube over the blue squares
+dominosa 1.0 puzzle: find the dominoes in the grid
+doom 1.1 DOOM in a window, with the shareware episode
+fifteen 1.0 puzzle: slide the tiles into order
+figlet 2.2.5 writes words in big letters
+flip 1.0 puzzle: turn all the lights on
+flood 1.0 puzzle: flood the grid with one colour
+galaxies 1.0 puzzle: split the grid into symmetric shapes
+gameboy 1.0 Game Boy emulator, with Tobu Tobu Girl
+guess 1.0 puzzle: find the hidden colour code
+inertia 1.0 puzzle: slide to the gems, miss the mines
+js 2.7.0 JavaScript, by Duktape
+keen 1.0 puzzle: a number square with sums
+lightup 1.0 puzzle: place bulbs to light every square
+loopy 1.0 puzzle: draw one loop around the numbers
+lua 5.4.8 the Lua programming language
+map 1.0 puzzle: colour a map with four colours
+mines 1.0 puzzle: find the mines without stepping on one
+nes 1.0 NES emulator, with the game falling
+net 1.0 puzzle: turn the pieces to connect the network
+pattern 1.0 puzzle: paint the hidden picture
+pegs 1.0 puzzle: jump pegs until one is left
+quake 1.0 Quake, with the free LibreQuake levels
+samegame 1.0 puzzle: clear groups of the same colour
+sl 5.03 a steam locomotive for when you mistype ls
+slant 1.0 puzzle: draw slanting lines without a loop
+sqlite 3.55.0 the SQLite database
+sudoku 1.0 puzzle: fill the grid with numbers
+tents 1.0 puzzle: put a tent next to every tree
+towers 1.0 puzzle: place towers so the views match
+untangle 1.0 puzzle: move the points until no lines cross
+zork 1.0 Zork I, the text adventure
+zork2 1.0 Zork II, the text adventure
+zork3 1.0 Zork III, the text adventure

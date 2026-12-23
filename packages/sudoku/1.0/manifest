@@ -1,0 +1,8 @@
+name sudoku
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: fill the grid with numbers
+file executable.elf 143056 fa9a19e5123e097b8e3063f258d078f5a559c352e5aa7a781899f82c31f94d61
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6

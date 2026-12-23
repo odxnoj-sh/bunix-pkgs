@@ -1,0 +1,8 @@
+name pegs
+version 1.0
+arch x86_64
+abi 1
+exec executable.elf
+about puzzle: jump pegs until one is left
+file executable.elf 110288 32b5d06b7de85e41e3ff7a2a042aaa3c6c19ada78d524dac9bf113b4eab63b2d
+file LICENSE 1350 eb18a1d915cb923b2da9fb1e79bcdf677b17ebfaada9ce5d5252e384266029c6
